@@ -1,0 +1,28 @@
+# Data files
+data/*
+!data/.gitkeep
+
+*.parquet
+*.csv
+*.db
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# System files
+.DS_Store
+
+# Logs
+*.log
+
+# IDE
+.idea/
+.vscode/
